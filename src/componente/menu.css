@@ -1,0 +1,60 @@
+.menu-section {
+  padding: 80px 40px;
+  background: #111111;
+}
+
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  text-align: center;
+  color: #f97316;
+  margin-bottom: 48px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.menu-card {
+  background: #1a1a1a;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: transform 0.25s, border-color 0.25s;
+}
+
+.menu-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(249, 115, 22, 0.4);
+}
+
+.menu-card-img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.menu-card-body {
+  padding: 14px 16px;
+}
+
+.menu-card-name {
+  font-size: 15px;
+  font-weight: 500;
+  color: #d1d5db;
+  margin-bottom: 6px;
+}
+
+.menu-card-price {
+  font-size: 16px;
+  font-weight: 600;
+  color: #f97316;
+}
+
+@media (max-width: 640px) {
+  .menu-section { padding: 60px 20px; }
+}

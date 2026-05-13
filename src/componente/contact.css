@@ -1,0 +1,32 @@
+.contact-section {
+  padding: 80px 40px;
+  background: #080808;
+  text-align: center;
+}
+
+.contact-location {
+  font-size: 16px;
+  color: #9ca3af;
+  margin-bottom: 28px;
+}
+
+.contact-btn {
+  display: inline-block;
+  background: #22c55e;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 14px 32px;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.contact-btn:hover {
+  background: #16a34a;
+  transform: scale(1.04);
+}
+
+@media (max-width: 640px) {
+  .contact-section { padding: 60px 20px; }
+}
